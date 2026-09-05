@@ -6,13 +6,13 @@
 
 | 種別 | Issue |
 |---|---|
-| 親 | [Issue #1](https://github.com/kkamegawa/gh-repobootstrapper/issues/1) |
-| 基盤 | [Issue #2](https://github.com/kkamegawa/gh-repobootstrapper/issues/2) |
-| CLIとAPI | [Issue #3](https://github.com/kkamegawa/gh-repobootstrapper/issues/3) |
-| Seedとコマンド | [Issue #4](https://github.com/kkamegawa/gh-repobootstrapper/issues/4) |
-| Repository・Actions・Security・Agent | [Issue #5](https://github.com/kkamegawa/gh-repobootstrapper/issues/5) |
-| Rulesetと検証 | [Issue #6](https://github.com/kkamegawa/gh-repobootstrapper/issues/6) |
-| テスト・リリース・文書 | [Issue #7](https://github.com/kkamegawa/gh-repobootstrapper/issues/7) |
+| 親 | [Issue #1](https://github.com/kkamegawa/gh-repospec/issues/1) |
+| 基盤 | [Issue #2](https://github.com/kkamegawa/gh-repospec/issues/2) |
+| CLIとAPI | [Issue #3](https://github.com/kkamegawa/gh-repospec/issues/3) |
+| Seedとコマンド | [Issue #4](https://github.com/kkamegawa/gh-repospec/issues/4) |
+| Repository・Actions・Security・Agent | [Issue #5](https://github.com/kkamegawa/gh-repospec/issues/5) |
+| Rulesetと検証 | [Issue #6](https://github.com/kkamegawa/gh-repospec/issues/6) |
+| テスト・リリース・文書 | [Issue #7](https://github.com/kkamegawa/gh-repospec/issues/7) |
 
 ## 背景
 
@@ -32,12 +32,12 @@ Copilot cloud agent共通のRepository MCP設定は公開REST endpointが確認�
 
 ## 実装フェーズ
 
-1. MIT/SECURITY基盤、日英設計文書、型付き設定モデル、strict loader、JSON Schema。（[Issue #2](https://github.com/kkamegawa/gh-repobootstrapper/issues/2)）
-2. CLI計画、GitHub CLI認証再利用、REST API client、capability preflight、型付きエラー、report。（[Issue #3](https://github.com/kkamegawa/gh-repobootstrapper/issues/3)）
-3. Seed staging、安全なZIP展開、衝突処理、承認済み外部コマンド実行。（[Issue #4](https://github.com/kkamegawa/gh-repobootstrapper/issues/4)）
-4. Repository、Actions、Security、Agent、variables、environments、secrets操作。（[Issue #5](https://github.com/kkamegawa/gh-repobootstrapper/issues/5)）
-5. Ruleset収束と適用後検証。（[Issue #6](https://github.com/kkamegawa/gh-repobootstrapper/issues/6)）
-6. テスト、クロスプラットフォームrelease workflow、利用文書、最終task記録。（[Issue #7](https://github.com/kkamegawa/gh-repobootstrapper/issues/7)）
+1. MIT/SECURITY基盤、日英設計文書、型付き設定モデル、strict loader、JSON Schema。（[Issue #2](https://github.com/kkamegawa/gh-repospec/issues/2)）
+2. CLI計画、GitHub CLI認証再利用、REST API client、capability preflight、型付きエラー、report。（[Issue #3](https://github.com/kkamegawa/gh-repospec/issues/3)）
+3. Seed staging、安全なZIP展開、衝突処理、承認済み外部コマンド実行。（[Issue #4](https://github.com/kkamegawa/gh-repospec/issues/4)）
+4. Repository、Actions、Security、Agent、variables、environments、secrets操作。（[Issue #5](https://github.com/kkamegawa/gh-repospec/issues/5)）
+5. Ruleset収束と適用後検証。（[Issue #6](https://github.com/kkamegawa/gh-repospec/issues/6)）
+6. テスト、クロスプラットフォームrelease workflow、利用文書、最終task記録。（[Issue #7](https://github.com/kkamegawa/gh-repospec/issues/7)）
 
 ## 検証
 

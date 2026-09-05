@@ -6,13 +6,13 @@
 
 | Type | Issue |
 |---|---|
-| Parent | [Issue #1](https://github.com/kkamegawa/gh-repobootstrapper/issues/1) |
-| Foundation | [Issue #2](https://github.com/kkamegawa/gh-repobootstrapper/issues/2) |
-| CLI and API | [Issue #3](https://github.com/kkamegawa/gh-repobootstrapper/issues/3) |
-| Seed and commands | [Issue #4](https://github.com/kkamegawa/gh-repobootstrapper/issues/4) |
-| Repository, Actions, security, agents | [Issue #5](https://github.com/kkamegawa/gh-repobootstrapper/issues/5) |
-| Rulesets and verification | [Issue #6](https://github.com/kkamegawa/gh-repobootstrapper/issues/6) |
-| Tests, release, documentation | [Issue #7](https://github.com/kkamegawa/gh-repobootstrapper/issues/7) |
+| Parent | [Issue #1](https://github.com/kkamegawa/gh-repospec/issues/1) |
+| Foundation | [Issue #2](https://github.com/kkamegawa/gh-repospec/issues/2) |
+| CLI and API | [Issue #3](https://github.com/kkamegawa/gh-repospec/issues/3) |
+| Seed and commands | [Issue #4](https://github.com/kkamegawa/gh-repospec/issues/4) |
+| Repository, Actions, security, agents | [Issue #5](https://github.com/kkamegawa/gh-repospec/issues/5) |
+| Rulesets and verification | [Issue #6](https://github.com/kkamegawa/gh-repospec/issues/6) |
+| Tests, release, documentation | [Issue #7](https://github.com/kkamegawa/gh-repospec/issues/7) |
 
 ## Background
 
@@ -32,12 +32,12 @@ Shared Copilot cloud-agent repository MCP settings have no documented public RES
 
 ## Implementation phases
 
-1. Foundation, schema, and bilingual design documents. ([Issue #2](https://github.com/kkamegawa/gh-repobootstrapper/issues/2))
-2. CLI planning, authentication reuse, REST API clients, preflight, errors, and reports. ([Issue #3](https://github.com/kkamegawa/gh-repobootstrapper/issues/3))
-3. Seed staging, safe ZIP extraction, conflict handling, and approved commands. ([Issue #4](https://github.com/kkamegawa/gh-repobootstrapper/issues/4))
-4. Repository, Actions, security, agent, variables, environments, and secrets. ([Issue #5](https://github.com/kkamegawa/gh-repobootstrapper/issues/5))
-5. Ruleset convergence and post-apply verification. ([Issue #6](https://github.com/kkamegawa/gh-repobootstrapper/issues/6))
-6. Tests, release workflow, usage documentation, and final task records. ([Issue #7](https://github.com/kkamegawa/gh-repobootstrapper/issues/7))
+1. Foundation, schema, and bilingual design documents. ([Issue #2](https://github.com/kkamegawa/gh-repospec/issues/2))
+2. CLI planning, authentication reuse, REST API clients, preflight, errors, and reports. ([Issue #3](https://github.com/kkamegawa/gh-repospec/issues/3))
+3. Seed staging, safe ZIP extraction, conflict handling, and approved commands. ([Issue #4](https://github.com/kkamegawa/gh-repospec/issues/4))
+4. Repository, Actions, security, agent, variables, environments, and secrets. ([Issue #5](https://github.com/kkamegawa/gh-repospec/issues/5))
+5. Ruleset convergence and post-apply verification. ([Issue #6](https://github.com/kkamegawa/gh-repospec/issues/6))
+6. Tests, release workflow, usage documentation, and final task records. ([Issue #7](https://github.com/kkamegawa/gh-repospec/issues/7))
 
 ## Verification
 
