@@ -6,6 +6,22 @@
 
 Issue [#12](https://github.com/kkamegawa/gh-repospec/issues/12) adds the exit-code contract, `plan --ci` as a drift check for scheduled workflows, and `apply --force-secrets` for credential rotation without a file edit. `docs/design.md` (`## Drift detection and CI`, and the exit-code paragraph) already specifies the intended behavior correctly; this plan is about closing the gap between that specification and the current, unimplemented CLI.
 
+## Status
+
+**Completed 2026-09-10.** [Issue #28](https://github.com/kkamegawa/gh-repospec/issues/28),
+[Issue #29](https://github.com/kkamegawa/gh-repospec/issues/29), and
+[Issue #30](https://github.com/kkamegawa/gh-repospec/issues/30) are closed, and every
+behavior described below ships. The rest of this page is kept as the plan as written on
+2026-09-08.
+
+One deviation from the scope boundary at the end of this page: Issue #30 also corrected
+`docs/design.md` and `docs/design_ja.md`. Their drift-detection prose said `plan --ci`
+"exits `2` when any change would be made", which contradicts the secret exclusion this
+plan introduced and the blocked-plan precedence in `planOutcome`. The correction and its
+reason are recorded as ADR record 7. The outcome table below now also lives in
+`design.md` as the normative record. The shipped predicate is `Plan.HasDrift()`, backed
+by `Plan.DriftCount()`, which `plan --ci` uses for the change count in its drift notice.
+
 ## Tracking
 
 | Type | Issue |

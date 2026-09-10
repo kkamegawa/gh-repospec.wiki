@@ -10,6 +10,20 @@
 段落）は既に想定される挙動を正しく規定しており、本計画はその仕様と未実装の現状CLIとのギャップを
 埋めるものです。
 
+## 状況
+
+**2026-09-10に完了。** [Issue #28](https://github.com/kkamegawa/gh-repospec/issues/28)、
+[Issue #29](https://github.com/kkamegawa/gh-repospec/issues/29)、
+[Issue #30](https://github.com/kkamegawa/gh-repospec/issues/30)はいずれもクローズ済みで、
+以下に記載した挙動はすべて出荷済みです。以降の本文は2026-09-08時点の計画として保存します。
+
+末尾のスコープ境界からの逸脱が1点あります。Issue #30では`docs/design.md`と
+`docs/design_ja.md`も訂正しました。両者のドリフト検出の記述は`plan --ci`を「変更が発生する
+場合に`2`で終了」としており、本計画が導入したsecret除外と、`planOutcome`におけるblocked優先の
+挙動に矛盾していました。訂正とその理由はADRのrecord 7に記録しています。以下の終了コード表は、
+規範側の記録として`design_ja.md`にも掲載しました。出荷された判定は`Plan.HasDrift()`で、
+`Plan.DriftCount()`が支えます。`plan --ci`はドリフト通知の件数にこれを使います。
+
 ## 追跡
 
 | 種別 | Issue |
