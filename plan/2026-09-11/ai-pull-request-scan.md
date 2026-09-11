@@ -8,7 +8,14 @@ GitHub released REST endpoints for AI Scan for pull requests in public preview o
 
 ## Status
 
-**In progress.** Design is agreed and recorded in `docs/design.md` and `docs/adr.md` record 8.
+**Implemented in [PR #36](https://github.com/kkamegawa/gh-repospec/pull/36), awaiting review.** The design is recorded in `docs/design.md` and `docs/adr.md` records 8 and 9.
+
+Two changes were added after the plan below was written, both found while verifying against an empty private repository without Advanced Security:
+
+- **ADR record 9.** A 403 from the CodeQL default setup or AI Scan read now means the feature is unavailable: blocked, or manual when `optional: true`, and `apply` skips the write. Without it, an optional declaration reported an update forever and `plan --ci` never exited `0` on such a repository. `import` also reports a CodeQL default setup 403 as a diagnostic instead of failing.
+- **PR review.** A failed optional CodeQL default setup write in the same `apply` run leaves the AI Scan dependency unsatisfied.
+
+Verification on that repository: `plan` reports both features as manual, `apply --yes` exits `0`, `plan --ci` exits `0`, `import` succeeds with diagnostics, and `import --into` proposes no changes. Seeding an existing empty repository fails with 409 for an unrelated, pre-existing reason and is tracked in [Issue #37](https://github.com/kkamegawa/gh-repospec/issues/37).
 
 ## Tracking
 

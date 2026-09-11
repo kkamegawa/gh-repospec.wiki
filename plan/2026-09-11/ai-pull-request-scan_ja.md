@@ -13,7 +13,23 @@ Pull RequestをAIで検査するGitHubのセキュリティ検出です。
 
 ## 状況
 
-**進行中。** 設計は合意済みで、`docs/design.md`と`docs/adr.md`の記録8に記載しています。
+**[PR #36](https://github.com/kkamegawa/gh-repospec/pull/36)で実装済み、レビュー待ち。** 設計は
+`docs/design.md`と`docs/adr.md`のrecord 8・9に記載しています。
+
+以下の計画を書いた後に、変更を2つ追加しました。いずれもAdvanced Securityのない空のprivate
+リポジトリで検証した際に見つかったものです。
+
+- **ADR record 9。** CodeQL default setupまたはAI Scanの読み取りが403の場合は機能が利用できないものと
+  扱い、blocked、`optional: true`ならmanualとし、`apply`は書き込みを行いません。これがないと、
+  そのようなリポジトリではoptionalの宣言がupdateを報告し続け、`plan --ci`が`0`で終了しません。
+  `import`もCodeQL default setupの403で失敗せず、診断として報告します。
+- **PRレビュー。** 同じ`apply`の中でoptionalのCodeQL default setupの書き込みが失敗した場合、
+  AI Scanの依存は満たされないものとして扱います。
+
+このリポジトリでの検証結果: `plan`は両機能をmanualと報告し、`apply --yes`と`plan --ci`は`0`で
+終了し、`import`は診断付きで成功し、`import --into`は変更を提案しませんでした。既存の空リポジトリ
+へのseedは、別の既存の理由により409で失敗するため、
+[Issue #37](https://github.com/kkamegawa/gh-repospec/issues/37)で追跡します。
 
 ## 追跡
 
