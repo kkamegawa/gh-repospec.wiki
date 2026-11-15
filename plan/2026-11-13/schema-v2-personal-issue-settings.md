@@ -14,6 +14,33 @@ Use two separate v2 documents with `scope: personal` or `scope: repository`. The
 
 Use `personal plan`, `personal apply`, and `personal import` for account settings. Match by name and retain undeclared definitions and options. Preserve existing option IDs when updating select fields. Apply stops on an account mismatch, a field type mismatch, or incomplete state. Field pinning and pinned order are managed in GitHub settings.
 
+## Authentication and permissions
+
+Personal issue settings use the authenticated user's account APIs. Repository administration alone does not grant these personal-account permissions.
+
+For OAuth app tokens and classic PATs, `personal plan` and `personal import` need the `read:user` scope. `personal apply` needs the broader `user` scope. For the GitHub CLI's stored OAuth credentials, refresh the scopes for the commands you intend to run:
+
+```bash
+# Read-only commands: personal plan and personal import
+gh auth refresh --hostname github.com --scopes read:user
+
+# Also enable personal apply
+gh auth refresh --hostname github.com --scopes read:user,user
+```
+
+Complete the browser or device authorization flow. Check the granted scopes and authenticated login; the login must match the document's `account`:
+
+```bash
+gh auth status -h github.com
+gh api user --jq .login
+```
+
+For a fine-grained PAT, grant user-level **Issue Types** and **Issue Fields** permissions: read for `plan` and `import`, and write for `apply`.
+
+References: [gh auth refresh](https://cli.github.com/manual/gh_auth_refresh), [Issue Types API](https://docs.github.com/en/rest/users/issue-types), [Issue Fields API](https://docs.github.com/en/rest/users/issue-fields).
+
 ## Implementation and verification
 
-Update the design and schema, add scoped CLI routing, then connect personal account APIs. Verify v1 compatibility, command isolation, YAML and JSON round trips, comment-preserving refresh, option ID retention, and repeat apply convergence. Live verification requires credentials with personal issue type and field permissions.
+Update the design and schema, add scoped CLI routing, then connect personal account APIs. Verify v1 compatibility, command isolation, YAML and JSON round trips, comment-preserving refresh, option ID retention, and repeat apply convergence.
+
+Live verification was completed with the required personal-account permissions. It confirmed import-to-plan convergence, repeat apply, refresh preservation, repository-command isolation, and select-option ID and omission preservation.
